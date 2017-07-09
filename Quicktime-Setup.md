@@ -11,5 +11,9 @@ If you'd like to use Video1 or other Quicktime codecs, you'll need Quicktime ins
     c. Press OK to accept the options
 
 
+3. Test it! Jump into the bin directory for the project and run the following:
 
+   ```QTConverter.exe .\Profiles\Quadra.xml PlaceHolder.mp4 Test.mov```
+
+   This should print the progress it is making in the conversion and produce a Sorenson compressed Quicktime file called Test.mov. If you have any errors please raise an issue in Github.
 
